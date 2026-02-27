@@ -1,5 +1,8 @@
 <?php
 
+use Contao\DataContainer;
+use Contao\DC_Table;
+
 /*
  * This file is part of the CssStyleSelector Bundle.
  *
@@ -17,7 +20,7 @@ $GLOBALS['TL_DCA']['tl_css_style_selector'] = array
     // Config
     'config'   => array
     (
-        'dataContainer'               => 'Table',
+        'dataContainer'               => DC_Table::class,
         'enableVersioning'            => true,
         'sql' => array
         (
